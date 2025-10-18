@@ -1,0 +1,4 @@
+name,base_salary,bonus,tax_rate
+Kim,3000000,200000,0.1
+Lee,2800000,0,0.09
+Park,3500000,500000,0.12
