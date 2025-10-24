@@ -1,0 +1,27 @@
+객체지향 종합 — “도서관 대출 관리 시스템(OOP)”
+
+> 과제 개요
+
+Book과 Member 클래스를 설계하여 대출/반납/검색을 구현하고, 대출 이력을 파일로 저장합니다.
+
+> 요구사항
+
+1. 클래스
+
+Book(isbn, title, author, stock)
+Member(mid, name)
+
+2. 기능
+
+loan(mid, isbn) : 재고(stock)가 1 이상일 때만 대출, 재고 감소
+return_book(mid, isbn) : 재고 증가
+find_by_title(keyword) : 제목 부분 검색
+모든 대출/반납을 loan_history.txt에 Append 기록
+
+
+> 예시 출력
+
+대출 성공: [MID=U001] (ISBN=978-1) '파이썬 기초'
+재고: 2 → 1
+반납 완료: [MID=U001] (ISBN=978-1)
+​
