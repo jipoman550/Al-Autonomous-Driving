@@ -1,0 +1,15 @@
+기초 실습 – CLI 기반 사용자 정보 등록 프로그램
+
+> 과제 설명:
+터미널에서 사용자 정보를 입력받아 SQLite 데이터베이스에 저장하고, 입력이 끝나면 전체 사용자 정보를 출력하는 프로그램을 작성
+
+> 구현 조건:
+사용자가 ID, 이름, 이메일, 출생연도를 input()으로 입력
+입력 종료 조건: ID에 빈 문자열 입력
+입력된 정보는 userTable 테이블에 저장
+종료 후 전체 사용자 목록을 출력 (SELECT * FROM userTable)
+
+> 주요 기술:
+sqlite3 모듈
+SQL 문: CREATE TABLE, INSERT, SELECT
+파이썬 입력 처리 (input(), while 루프 등)
